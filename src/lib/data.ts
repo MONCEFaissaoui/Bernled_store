@@ -1,0 +1,55 @@
+import { Product } from '../types';
+
+export const products: Product[] = [
+  {
+    id: '1',
+    name: 'Bern Ultra A19 LED',
+    description: 'High-performance A19 bulb with superior color rendering and energy efficiency.',
+    price: 19.99,
+    category: 'Bulbs',
+    image: 'https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=800&auto=format&fit=crop',
+    featured: true,
+  },
+  {
+    id: '2',
+    name: 'Bern Neon Pro Strip',
+    description: '5-meter flexible smart strip with millions of colors and dynamic lighting effects.',
+    price: 79.99,
+    category: 'Smart Strips',
+    image: 'https://images.unsplash.com/photo-1558239027-5197825ad932?q=80&w=800&auto=format&fit=crop',
+    featured: true,
+  },
+  {
+    id: '3',
+    name: 'Bern Arch Horizon Wall Wash',
+    description: 'Professional architectural lighting for stunning wall wash effects and outdoor highlighting.',
+    price: 249.99,
+    category: 'Architectural',
+    image: 'https://images.unsplash.com/photo-1507412893552-024838c84e1c?q=80&w=800&auto=format&fit=crop',
+    featured: true,
+  },
+  {
+    id: '4',
+    name: 'Bern Smart Candle B11',
+    description: 'Elegant candle-shaped smart bulb perfect for chandeliers and accent lighting.',
+    price: 24.99,
+    category: 'Bulbs',
+    image: 'https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: '5',
+    name: 'Bern Gradient Flow Strip',
+    description: 'Advanced addressable LED strip for seamless color transitions and home theater sync.',
+    price: 129.99,
+    category: 'Smart Strips',
+    image: 'https://images.unsplash.com/photo-1565814636199-ae8133055c1c?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: '6',
+    name: 'Bern Zenith Recessed Downlight',
+    description: 'Minimalist architectural recessed lighting with adjustable beam angles.',
+    price: 89.99,
+    category: 'Architectural',
+    image: 'https://images.unsplash.com/photo-1534073828943-f801091bb18c?q=80&w=800&auto=format&fit=crop',
+  },
+];
